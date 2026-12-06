@@ -21,7 +21,7 @@ I build and deploy production software that solves real-world operational and bu
 - **HydroDrags** — Production event and competition management platform.
 - **Leadfinder** — Automated business discovery and lead qualification.
 - **Dynamic DNS** — Cloudflare DNS and infrastructure automation.
-- **NoteBot** — Native iOS application.
+- **NoteBot** — Native iOS application for AI powered note taking.
 - **FishReports** — Fisheries data collection, backend and mobile platform.
 
 ### Education & Certifications
