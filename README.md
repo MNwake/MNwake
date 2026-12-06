@@ -1,16 +1,37 @@
-## Hi there 👋
+# Theo Koester
 
-<!--
-**MNwake/MNwake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on backend development, mobile applications, infrastructure automation, and business systems.
 
-Here are some ideas to get you started:
+I build and deploy production software that solves real-world operational and business challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+**Languages:** Python, Swift, C#, Java, Go, C++, Dart, SQL, JavaScript
+
+**Backend:** FastAPI, REST APIs, WebSockets, Microservices
+
+**Frontend & Mobile:** SwiftUI, Flutter, Svelte, React, Angular
+
+**Databases:** MongoDB, PostgreSQL, MySQL, Redis
+
+**Infrastructure:** Linux, Docker, Nginx, AWS, Cloudflare, Git, systemd
+
+### Featured Projects
+
+- **HydroDrags** — Production event and competition management platform.
+- **Leadfinder** — Automated business discovery and lead qualification.
+- **Dynamic DNS** — Cloudflare DNS and infrastructure automation.
+- **NoteBot** — Native iOS application.
+- **FishReports** — Fisheries data collection, backend and mobile platform.
+
+### Education & Certifications
+
+- B.S. Software Engineering
+- Bachelor's in Business Administration
+- AWS Certified Cloud Practitioner
+- CompTIA Project+
+- ITIL Foundation
+
+### Connect
+
+[Koester Ventures](https://koesterventures.com)
